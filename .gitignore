@@ -1,0 +1,7 @@
+.venv/
+.bootstrap/
+.env
+__pycache__/
+.pytest_cache/
+.supportlens/
+.DS_Store
